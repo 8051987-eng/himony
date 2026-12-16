@@ -1,0 +1,36 @@
+header{
+    text-align: center;
+    color:white;
+    font-size: 100px;
+}
+body{
+     background-image: 
+        linear-gradient(rgba(65, 105, 225, 0.7), rgba(65, 105, 225, 0.7)),
+        url('image_8902012d.webp');
+    
+    background-color: royalblue; /* Fallback if the image fails to load */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+h1{
+    text-align: center;
+    color:white;
+}
+button {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: gray;
+  color:white;
+  font-size: 40px;
+}
+.cam{
+    display: block;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: lightskyblue;
+  color:white;
+  font-size: 40px;
+}
