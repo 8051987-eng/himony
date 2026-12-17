@@ -1,10 +1,7 @@
 header{
     text-align: center;
     font-size: 70px;
-    document.getElementById("16").addEventListener("click", (event) => {
-    event.target.style.backgroundColor = 'green';
-    event.target.textContent = 'correct!';
-});
+    background-color: white
 }
 body{
     background-color: rgb(216, 216, 216);
