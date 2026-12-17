@@ -1,0 +1,13 @@
+header{
+    text-align: center;
+    font-size: 70px;
+}
+h1{
+    text-align: center;
+    font-size: 35px;
+}
+button{
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
