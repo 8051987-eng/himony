@@ -10,3 +10,9 @@ document.getElementById("google").addEventListener("click", (event) => {
 document.getElementById("slide").addEventListener("click", (event) => {
     window.location.href="slide.html"
 });
+document.getElementById("grade").addEventListener("click", (event) => {
+    window.location.href="grade.html"
+});
+document.getElementById("test").addEventListener("click", (event) => {
+    window.location.href="per.html"
+});
