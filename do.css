@@ -1,0 +1,11 @@
+header{
+    background-color: white;
+    font-size: 70px;
+    text-align: center;
+}
+body{
+    background-color: rgb(197, 197, 197);
+}
+li{
+    font-size: 20px;
+}
