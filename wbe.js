@@ -7,3 +7,6 @@ document.getElementById("sign").addEventListener("click", (event) => {
 document.getElementById("google").addEventListener("click", (event) => {
     window.location.href="docs.html"
 });
+document.getElementById("slide").addEventListener("click", (event) => {
+    window.location.href="slide.html"
+});
