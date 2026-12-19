@@ -16,3 +16,12 @@ document.getElementById("grade").addEventListener("click", (event) => {
 document.getElementById("test").addEventListener("click", (event) => {
     window.location.href="per.html"
 });
+document.getElementById("mail").addEventListener("click", (event) => {
+    window.location.href="mail.html"
+});
+document.getElementById("mxl").addEventListener("click", (event) => {
+    window.location.href="mxl.html"
+});
+document.getElementById("trans").addEventListener("click", (event) => {
+    window.location.href="trans.html"
+});
