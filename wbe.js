@@ -25,3 +25,9 @@ document.getElementById("mxl").addEventListener("click", (event) => {
 document.getElementById("trans").addEventListener("click", (event) => {
     window.location.href="trans.html"
 });
+document.getElementById("cal").addEventListener("click", (event) => {
+    window.location.href="cal.html"
+});
+document.getElementById("drive").addEventListener("click", (event) => {
+    window.location.href="drive.html"
+});
