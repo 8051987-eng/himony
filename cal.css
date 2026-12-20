@@ -1,0 +1,31 @@
+header{
+    text-align: center;
+    font-size: 60px;
+}
+p{
+    text-align: center;
+    font-size: 30px;
+}
+button{
+    background: none;
+    border: none;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  flex: 1;
+}
+.day-label {
+  text-align: center;
+  font-size: 11px;
+  font-weight: 500;
+  color: #70757a;
+  padding: 8px 0;
+  border-right: 1px solid #dadce0;
+}
+.back{
+    background-color: #70757a;
+}
