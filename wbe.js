@@ -31,3 +31,6 @@ document.getElementById("cal").addEventListener("click", (event) => {
 document.getElementById("drive").addEventListener("click", (event) => {
     window.location.href="drive.html"
 });
+document.getElementById("edg").addEventListener("click", (event) => {
+    window.location.href="edg.html"
+});
