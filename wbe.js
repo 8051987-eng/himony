@@ -34,3 +34,6 @@ document.getElementById("drive").addEventListener("click", (event) => {
 document.getElementById("edg").addEventListener("click", (event) => {
     window.location.href="edg.html"
 });
+document.getElementById("ex").addEventListener("click", (event) => {
+    window.location.href="ex.html"
+});
