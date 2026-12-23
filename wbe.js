@@ -37,3 +37,9 @@ document.getElementById("edg").addEventListener("click", (event) => {
 document.getElementById("ex").addEventListener("click", (event) => {
     window.location.href="ex.html"
 });
+document.getElementById("of").addEventListener("click", (event) => {
+    window.location.href="of.html"
+});
+document.getElementById("power").addEventListener("click", (event) => {
+    window.location.href="power.html"
+});
