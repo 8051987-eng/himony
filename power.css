@@ -1,1 +1,18 @@
+header{
+    font-size: 50px;
+    background-color: white;
+    text-align: center;
+}
+body{
+    background-color: rgb(197, 195, 195);
+}
 
+p{
+    text-align: center;
+    font-size: 20px;
+}
+button{
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
