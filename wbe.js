@@ -13,3 +13,11 @@ document.getElementById("grade").addEventListener("click", (event) => {
 document.getElementById("mail").addEventListener("click", (event) => {
     window.location.href="mail.html"
 });
+document.getElementById("sign").addEventListener("click", (event) => {
+    window.location.href="index.html"
+});
+document.getElementById("100")?.addEventListener("click", () => {
+  document.getElementById("grade")?.remove();
+  event.target.textContent =  'HAHA YOU FOT SCAMED!';
+
+});
