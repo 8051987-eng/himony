@@ -1,0 +1,15 @@
+document.getElementById("b").addEventListener("click", (event) => {
+    window.location.href="web.html"
+});
+document.getElementById("schoolork").addEventListener("click", (event) => {
+    window.location.href="schoolork.html"
+});
+document.getElementById("mxl").addEventListener("click", (event) => {
+    window.location.href="mxl.html"
+});
+document.getElementById("edg").addEventListener("click", (event) => {
+    window.location.href="edg.html"
+});
+document.getElementById("test").addEventListener("click", (event) => {
+    window.location.href="per.html"
+});
