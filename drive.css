@@ -1,1 +1,22 @@
-
+header{
+    font-size: 60px;
+    text-align: center;
+}
+.drive-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  flex: 1;
+}
+.drive {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 500;
+  color: #70757a;
+  padding: 8px 0;
+  border-right: 1px solid #dadce0;
+}
+.grid{
+    display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  flex: 1;
+}
