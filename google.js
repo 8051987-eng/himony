@@ -16,3 +16,12 @@ document.getElementById("trans").addEventListener("click", (event) => {
 document.getElementById("cal").addEventListener("click", (event) => {
     window.location.href="cal.html"
 });
+document.getElementById("form").addEventListener("click", (event) => {
+    window.location.href="form.html"
+});
+document.getElementById("sheet").addEventListener("click", (event) => {
+    window.location.href="sheet.html"
+});
+document.getElementById("gemini").addEventListener("click", (event) => {
+    window.location.href="gemini.html"
+});
