@@ -13,3 +13,6 @@ document.getElementById("ex").addEventListener("click", (event) => {
 document.getElementById("word").addEventListener("click", (event) => {
     window.location.href="word.html"
 });
+document.getElementById("co").addEventListener("click", (event) => {
+    window.location.href="co.html"
+});
