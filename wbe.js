@@ -18,6 +18,7 @@ document.getElementById("sign").addEventListener("click", (event) => {
 });
 document.getElementById("100")?.addEventListener("click", () => {
   document.getElementById("grade")?.remove();
-  event.target.textContent =  'HAHA YOU FOT SCAMED!';
+  window.location.href="expelled.html"
+
 
 });
