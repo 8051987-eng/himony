@@ -28,3 +28,6 @@ document.getElementById("gemini").addEventListener("click", (event) => {
 document.getElementById("sites").addEventListener("click", (event) => {
     window.location.href="sites.html"
 });
+document.getElementById("keep").addEventListener("click", (event) => {
+    window.location.href="keep.html"
+});
