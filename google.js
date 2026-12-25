@@ -25,3 +25,6 @@ document.getElementById("sheet").addEventListener("click", (event) => {
 document.getElementById("gemini").addEventListener("click", (event) => {
     window.location.href="gemini.html"
 });
+document.getElementById("sites").addEventListener("click", (event) => {
+    window.location.href="sites.html"
+});
