@@ -16,3 +16,6 @@ document.getElementById("word").addEventListener("click", (event) => {
 document.getElementById("co").addEventListener("click", (event) => {
     window.location.href="co.html"
 });
+document.getElementById("pad").addEventListener("click", (event) => {
+    window.location.href="pad.html"
+});
