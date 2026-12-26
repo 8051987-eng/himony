@@ -1,0 +1,30 @@
+.grid{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100vh;
+    background: #f4f4f4;
+}
+.c{
+    margin-left: 25px;
+    height: 50px;
+}
+p{
+    text-align: center;
+    font-size: 20px;
+}
+header{
+    font-size: 50px;
+    text-align: center;
+}
+.back{
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+.b{
+    margin-left: 25px;
+    height: 50px;
+    width: 87px;
+}
