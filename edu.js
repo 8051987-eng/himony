@@ -13,3 +13,6 @@ document.getElementById("edg").addEventListener("click", (event) => {
 document.getElementById("test").addEventListener("click", (event) => {
     window.location.href="per.html"
 });
+document.getElementById("san").addEventListener("click", (event) => {
+    window.location.href="san.html"
+});
