@@ -44,3 +44,23 @@ input {
     font-size: 18px;
     order: 2;
 }
+.mascot {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    margin: 0;
+    z-index: 99999;
+    pointer-events: auto;
+    cursor: pointer;
+    width: 200px;
+    height: 200px;
+}
+.p{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    margin: 0;
+    z-index: 99999;
+    pointer-events: auto;
+    cursor: pointer;
+}
