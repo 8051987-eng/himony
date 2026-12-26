@@ -109,3 +109,25 @@ input?.addEventListener("input", () => {
     
   }
 });
+const messages = [
+  "HELLO",
+  "Learning is important",
+  "Keep up the great work!",
+  "coding is fun",
+  "I am the website mascot",
+  "Complete your work before playing games",
+  "Dont use ai for your work",
+  "make sure to check your missing assignments",
+  "Whats the capital of france oui paris",
+  " This website uses 3 coding launguage Html, Css and Javascript",
+  "You should use gemini because it is the best"
+  
+];
+
+document.getElementById("mascot")?.addEventListener("click", () => {
+  const paragraph = document.querySelector("p");
+  if (paragraph) {
+    const randomIndex = Math.floor(Math.random() * messages.length);
+    paragraph.textContent = messages[randomIndex];
+  }
+});
