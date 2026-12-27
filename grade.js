@@ -1,13 +1,24 @@
-document.getElementById("academic")?.addEventListener("click", () => {
-  const text = document.getElementById("a"); 
-  if (text) {
-    text.style.display = "block"; 
-  }
+function showSection(activeId) {
+  const sections = ["a", "b", "c", "d"];
+  sections.forEach((id) => {
+    const el = document.getElementById(id);
+    if (el) {
+      el.style.display = id === activeId ? "block" : "none";
+    }
+  });
+}
+
+document.getElementById("academic")?.addEventListener("click", () => showSection("a"));
+document.getElementById("attendence")?.addEventListener("click", () => showSection("b"));
+document.getElementById("plan")?.addEventListener("click", () => showSection("c"));
+document.getElementById("grades")?.addEventListener("click", () => showSection("d"));
+
+document.getElementById("gpa").addEventListener("click", (event) => {
+    event.target.textContent = 'You have a gpa of 3.20';
 });
-document.getElementById("attendence")?.addEventListener("click", () => {
-  const text = document.getElementById("b"); 
-  if (text) {
-    text.style.display = "block"; 
-  }
-  
+document.getElementById("credits").addEventListener("click", (event) => {
+    event.target.textContent = 'Only 3 credits';
+});
+document.getElementById("g").addEventListener("click", (event) => {
+    window.location.href="web.html"
 });
