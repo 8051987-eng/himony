@@ -48,7 +48,6 @@ input?.addEventListener("input", () => {
     document.getElementById("mail")?.remove();
     document.getElementById("grade")?.remove();
     document.getElementById("fol1")?.remove();
-    document.getElementById("fol3")?.remove();
     
   }
     if (input.value.toLowerCase().includes("d")) {
@@ -74,29 +73,177 @@ input?.addEventListener("input", () => {
     document.getElementById("fol3")?.remove();
     
   }
-    if (input.value.toLowerCase().includes("t")) {
+    if (input.value.toLowerCase().includes("g")) {
     document.getElementById("100")?.remove();
-    document.getElementById("mail")?.remove();
-    document.getElementById("grade")?.remove();
+    document.getElementById("fol1")?.remove();
     document.getElementById("fol3")?.remove();
     
   }
 
-    if (input.value.toLowerCase().includes("p")) {
+    if (input.value.toLowerCase().includes("h")) {
     document.getElementById("100")?.remove();
+    document.getElementById("fol1")?.remove();
+    document.getElementById("fol3")?.remove();
+    document.getElementById("fol2")?.remove();
     document.getElementById("mail")?.remove();
     document.getElementById("grade")?.remove();
+    
+  }
+    if (input.value.toLowerCase().includes("i")) {
+    document.getElementById("100")?.remove();
+    document.getElementById("fol1")?.remove();
+    document.getElementById("fol3")?.remove();
+    document.getElementById("fol2")?.remove();
+    document.getElementById("mail")?.remove();
+    document.getElementById("grade")?.remove();
+    
+  }
+    if (input.value.toLowerCase().includes("j")) {
+    document.getElementById("100")?.remove();
+    document.getElementById("fol1")?.remove();
+    document.getElementById("fol3")?.remove();
+    document.getElementById("fol2")?.remove();
+    document.getElementById("mail")?.remove();
+    document.getElementById("grade")?.remove();
+    
+  }
+    if (input.value.toLowerCase().includes("k")) {
+    document.getElementById("100")?.remove();
+    document.getElementById("fol1")?.remove();
+    document.getElementById("fol3")?.remove();
+    document.getElementById("mail")?.remove();
+    document.getElementById("grade")?.remove();
+    
+  }
+    if (input.value.toLowerCase().includes("l")) {
+    document.getElementById("100")?.remove();
+    document.getElementById("fol1")?.remove();
+    document.getElementById("fol3")?.remove();
+    document.getElementById("fol2")?.remove();
+    document.getElementById("mail")?.remove();
+    document.getElementById("grade")?.remove();
+    
+  }
+    if (input.value.toLowerCase().includes("m")) {
+    document.getElementById("100")?.remove();
+    document.getElementById("fol1")?.remove();
+    document.getElementById("fol3")?.remove();
+    document.getElementById("fol2")?.remove();
+    document.getElementById("mail")?.remove();
+    document.getElementById("grade")?.remove();
+    
+  }
+    if (input.value.toLowerCase().includes("n")) {
+    document.getElementById("100")?.remove();
     document.getElementById("fol1")?.remove();
     document.getElementById("fol2")?.remove();
+    document.getElementById("mail")?.remove();
+    document.getElementById("grade")?.remove();
     
+  }
+    if (input.value.toLowerCase().includes("o")) {
+    document.getElementById("100")?.remove();
+    document.getElementById("fol1")?.remove();
+    document.getElementById("fol2")?.remove();
+    document.getElementById("mail")?.remove();
+    document.getElementById("grade")?.remove();
+    
+  }
+    if (input.value.toLowerCase().includes("p")) {
+    document.getElementById("100")?.remove();
+    document.getElementById("fol1")?.remove();
+    document.getElementById("fol2")?.remove();
+    document.getElementById("mail")?.remove();
+    document.getElementById("grade")?.remove();
+    
+  }
+    if (input.value.toLowerCase().includes("q")) {
+    document.getElementById("100")?.remove();
+    document.getElementById("fol1")?.remove();
+    document.getElementById("fol3")?.remove();
+    document.getElementById("fol2")?.remove();
+    document.getElementById("mail")?.remove();
+    document.getElementById("grade")?.remove();
+    
+  }
+    if (input.value.toLowerCase().includes("r")) {
+    document.getElementById("100")?.remove();
+    document.getElementById("fol1")?.remove();
+    document.getElementById("fol3")?.remove();
+    document.getElementById("fol2")?.remove();
+    document.getElementById("mail")?.remove();
+    document.getElementById("grade")?.remove();
+    
+  }
+    if (input.value.toLowerCase().includes("s")) {
+    document.getElementById("100")?.remove();
+    document.getElementById("fol3")?.remove();
+    document.getElementById("mail")?.remove();
+    document.getElementById("grade")?.remove();
+    
+  }
+    if (input.value.toLowerCase().includes("t")) {
+    document.getElementById("100")?.remove();
+    document.getElementById("fol3")?.remove();
+    document.getElementById("mail")?.remove();
+    document.getElementById("grade")?.remove();
+    
+  }
+    if (input.value.toLowerCase().includes("u")) {
+    document.getElementById("100")?.remove();
+    document.getElementById("fol1")?.remove();
+    document.getElementById("fol3")?.remove();
+    document.getElementById("fol2")?.remove();
+    document.getElementById("mail")?.remove();
+    document.getElementById("grade")?.remove();
+  }
+    if (input.value.toLowerCase().includes("v")) {
+    document.getElementById("100")?.remove();
+    document.getElementById("fol1")?.remove();
+    document.getElementById("fol3")?.remove();
+    document.getElementById("fol2")?.remove();
+    document.getElementById("mail")?.remove();
+    document.getElementById("grade")?.remove();
+  }
+    if (input.value.toLowerCase().includes("v")) {
+    document.getElementById("100")?.remove();
+    document.getElementById("fol1")?.remove();
+    document.getElementById("fol3")?.remove();
+    document.getElementById("fol2")?.remove();
+    document.getElementById("mail")?.remove();
+    document.getElementById("grade")?.remove();
   }
     if (input.value.toLowerCase().includes("w")) {
     document.getElementById("100")?.remove();
+    document.getElementById("fol1")?.remove();
+    document.getElementById("fol3")?.remove();
+    document.getElementById("fol2")?.remove();
     document.getElementById("mail")?.remove();
     document.getElementById("grade")?.remove();
+  }
+    if (input.value.toLowerCase().includes("x")) {
+    document.getElementById("100")?.remove();
     document.getElementById("fol1")?.remove();
+    document.getElementById("fol3")?.remove();
     document.getElementById("fol2")?.remove();
-    
+    document.getElementById("mail")?.remove();
+    document.getElementById("grade")?.remove();
+  }
+    if (input.value.toLowerCase().includes("y")) {
+    document.getElementById("100")?.remove();
+    document.getElementById("fol1")?.remove();
+    document.getElementById("fol3")?.remove();
+    document.getElementById("fol2")?.remove();
+    document.getElementById("mail")?.remove();
+    document.getElementById("grade")?.remove();
+  }
+    if (input.value.toLowerCase().includes("z")) {
+    document.getElementById("100")?.remove();
+    document.getElementById("fol1")?.remove();
+    document.getElementById("fol3")?.remove();
+    document.getElementById("fol2")?.remove();
+    document.getElementById("mail")?.remove();
+    document.getElementById("grade")?.remove();
   }
 });
 const messages = [
@@ -110,7 +257,14 @@ const messages = [
   "make sure to check your missing assignments",
   "Whats the capital of france oui paris",
   " This website uses 3 coding launguage Html, Css and Javascript",
-  "You should use gemini because it is the best"
+  "You should use gemini because it is the best",
+  "Abcdefghijklmnopqrstuvwxyz",
+  "Hey its me its verity ask me anything",
+  "I know 4 coding launguages",
+  "schoolork is a learning app",
+  "please check your mail",
+  "You are faling so many clases",
+  "Please do you mxl"
   
 ];
 
