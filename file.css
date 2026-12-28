@@ -1,0 +1,17 @@
+header{
+    text-align: center;
+    font-size: 50px;
+    background-color: rgba(15, 172, 211, 0.733);
+}
+body{
+    background-color: darkblue;
+}
+button{
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+.pic{
+    width: 72px;
+    height: 72px;
+}
