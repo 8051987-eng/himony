@@ -16,3 +16,6 @@ document.getElementById("test").addEventListener("click", (event) => {
 document.getElementById("san").addEventListener("click", (event) => {
     window.location.href="san.html"
 });
+document.getElementById("ink").addEventListener("click", (event) => {
+    window.location.href="ink.html"
+});
