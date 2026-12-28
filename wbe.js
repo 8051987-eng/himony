@@ -20,6 +20,9 @@ document.getElementById("100")?.addEventListener("click", () => {
   document.getElementById("grade")?.remove();
   window.location.href="expelled.html"
 });
+document.getElementById("data").addEventListener("click", (event) => {
+    window.location.href="data.html"
+});
 
 const input = document.getElementById("ask");
 let spawnedBtn = null;
