@@ -1,5 +1,17 @@
-.grid{
-    display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  flex: 1;
+header{
+  background-color: rgb(49, 49, 49);
+  color: white;
+  font-size: 50px;
+  text-align: center;
+}
+p{
+  font-size: 20px;
+  font-style: italic;
+  border-bottom: 1px solid black;
+  border-top: 1px solid black;
+}
+button{
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
 }
