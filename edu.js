@@ -19,3 +19,6 @@ document.getElementById("san").addEventListener("click", (event) => {
 document.getElementById("ink").addEventListener("click", (event) => {
     window.location.href="ink.html"
 });
+document.getElementById("scopes").addEventListener("click", (event) => {
+    window.location.href="scopes.html"
+});
