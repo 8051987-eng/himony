@@ -22,3 +22,6 @@ document.getElementById("ink").addEventListener("click", (event) => {
 document.getElementById("scopes").addEventListener("click", (event) => {
     window.location.href="scopes.html"
 });
+document.getElementById("ed").addEventListener("click", (event) => {
+    window.location.href="ed.html"
+});
