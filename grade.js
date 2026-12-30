@@ -1,5 +1,5 @@
 function showSection(activeId) {
-  const sections = ["a", "b", "c", "d"];
+  const sections = ["a", "b", "c", "d", "e"];
   sections.forEach((id) => {
     const el = document.getElementById(id);
     if (el) {
@@ -12,6 +12,7 @@ document.getElementById("academic")?.addEventListener("click", () => showSection
 document.getElementById("attendence")?.addEventListener("click", () => showSection("b"));
 document.getElementById("plan")?.addEventListener("click", () => showSection("c"));
 document.getElementById("grades")?.addEventListener("click", () => showSection("d"));
+document.getElementById("pba")?.addEventListener("click", () => showSection("e"));
 
 document.getElementById("gpa").addEventListener("click", (event) => {
     event.target.textContent = 'You have a gpa of 3.20';
