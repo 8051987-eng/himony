@@ -25,3 +25,6 @@ document.getElementById("scopes").addEventListener("click", (event) => {
 document.getElementById("ed").addEventListener("click", (event) => {
     window.location.href="ed.html"
 });
+document.getElementById("gray").addEventListener("click", (event) => {
+    window.location.href="gray.html"
+});
