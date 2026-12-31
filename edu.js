@@ -28,3 +28,6 @@ document.getElementById("ed").addEventListener("click", (event) => {
 document.getElementById("gray").addEventListener("click", (event) => {
     window.location.href="gray.html"
 });
+document.getElementById("work").addEventListener("click", (event) => {
+    window.location.href="work.html"
+});
