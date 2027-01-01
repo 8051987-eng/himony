@@ -6,8 +6,11 @@ h1{
     text-align: center;
     font-size: 25px;
 }
-body{
-    background-color:rgb(192, 192, 192);
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    url("newyears.png") center / cover no-repeat fixed;
 }
 .grid{
   grid-template-columns: repeat(5, 1fr);
