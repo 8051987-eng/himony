@@ -135,7 +135,6 @@ input?.addEventListener("input", () => {
   }
     if (input.value.toLowerCase().includes("m")) {
     document.getElementById("100")?.remove();
-    document.getElementById("fol1")?.remove();
     document.getElementById("fol3")?.remove();
     document.getElementById("fol2")?.remove();
     document.getElementById("mail")?.remove();
@@ -152,7 +151,6 @@ input?.addEventListener("input", () => {
   }
     if (input.value.toLowerCase().includes("o")) {
     document.getElementById("100")?.remove();
-    document.getElementById("fol1")?.remove();
     document.getElementById("fol2")?.remove();
     document.getElementById("mail")?.remove();
     document.getElementById("grade")?.remove();
@@ -173,7 +171,7 @@ input?.addEventListener("input", () => {
     document.getElementById("fol2")?.remove();
     document.getElementById("mail")?.remove();
     document.getElementById("grade")?.remove();
-    
+
   }
     if (input.value.toLowerCase().includes("r")) {
     document.getElementById("100")?.remove();
@@ -224,7 +222,6 @@ input?.addEventListener("input", () => {
   }
     if (input.value.toLowerCase().includes("w")) {
     document.getElementById("100")?.remove();
-    document.getElementById("fol1")?.remove();
     document.getElementById("fol3")?.remove();
     document.getElementById("fol2")?.remove();
     document.getElementById("mail")?.remove();
@@ -240,7 +237,6 @@ input?.addEventListener("input", () => {
   }
     if (input.value.toLowerCase().includes("y")) {
     document.getElementById("100")?.remove();
-    document.getElementById("fol1")?.remove();
     document.getElementById("fol3")?.remove();
     document.getElementById("fol2")?.remove();
     document.getElementById("mail")?.remove();
@@ -274,7 +270,6 @@ const messages = [
   "please check your mail",
   "You are faling so many clases",
   "Please do you mxl"
-  
 ];
 
 document.getElementById("mascot")?.addEventListener("click", () => {
