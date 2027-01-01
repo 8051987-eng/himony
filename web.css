@@ -13,8 +13,10 @@ h1 {
 }
 
 body {
-    background-color: rgb(192, 192, 192);
-    margin: 0;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    url("newyears.png") center / cover no-repeat fixed;
 }
 
 .grid {
